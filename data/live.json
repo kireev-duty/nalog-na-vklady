@@ -1,8 +1,8 @@
 {
- "updated": "2026-11-30T13:18:47.354Z",
+ "updated": "2026-12-01T20:47:08.108Z",
  "key": {
   "current": {
-   "date": "2026-11-30",
+   "date": "2026-12-01",
    "rate": 14
   },
   "changes": [
@@ -106,8 +106,8 @@
    },
    "2026": {
     "rate": 16,
-    "months": 11,
-    "final": false
+    "months": 12,
+    "final": true
    }
   },
   "nextMeeting": "2026-12-18"
@@ -388,7 +388,7 @@
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
    "updated": "2026-11-30T13:18:47.354Z",
-   "ok": true,
+   "ok": false,
    "offers": [
     {
      "name": "ВТБ-Вклад в рублях",
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-11-30T13:18:47.354Z",
+   "updated": "2026-12-01T20:47:08.108Z",
    "ok": true,
    "offers": [
     {
@@ -577,7 +577,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-11-30T13:18:47.354Z",
+   "updated": "2026-12-01T20:47:08.108Z",
    "ok": true,
    "offers": [
     {
@@ -594,7 +594,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-11-30T13:18:47.354Z",
+   "updated": "2026-12-01T20:47:08.108Z",
    "ok": true,
    "offers": [
     {
@@ -693,7 +693,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-11-30T13:18:47.354Z",
+   "updated": "2026-12-01T20:47:08.108Z",
    "ok": true,
    "offers": [
     {
@@ -848,15 +848,15 @@
   "ok   cbr top-10",
   "ok   cbr calendar",
   "ok   news",
-  "ok   cbr key rate",
   "ok   bank gpb",
-  "ok   bank vtb",
   "ok   bank tbank",
-  "ok   bank rshb",
+  "ok   cbr key rate",
   "ok   bank bspb",
+  "ok   bank rshb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
   "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
   "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
+  "FAIL bank vtb: https://www.vtb.ru/personal/vklady-i-scheta/: The operation was aborted due to timeout",
   "FAIL bank domrf: https://domrfbank.ru/deposits/: The operation was aborted due to timeout"
  ]
 }

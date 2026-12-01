@@ -10,14 +10,14 @@
   "https://tass.ru/ekonomika/28362229"
  ],
  "bankFails": {
-  "vtb": 0,
+  "vtb": 1,
   "gpb": 0,
   "tbank": 0,
   "rshb": 0,
-  "domrf": 1,
+  "domrf": 2,
   "bspb": 0,
-  "akbars": 7,
-  "uralsib": 7
+  "akbars": 8,
+  "uralsib": 8
  },
  "bill": "22:2026-11-24:Госдума: третье чтение",
  "key": 14

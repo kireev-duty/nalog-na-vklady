@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-01T20:47:08.108Z",
+ "updated": "2026-12-03T01:57:27.576Z",
  "key": {
   "current": {
-   "date": "2026-12-01",
+   "date": "2026-12-02",
    "rate": 14
   },
   "changes": [
@@ -113,10 +113,6 @@
   "nextMeeting": "2026-12-18"
  },
  "top10": [
-  {
-   "decade": "II.01.2025",
-   "rate": 21.523
-  },
   {
    "decade": "III.01.2025",
    "rate": 21.473
@@ -380,6 +376,10 @@
   {
    "decade": "II.11.2026",
    "rate": 13.325
+  },
+  {
+   "decade": "III.11.2026",
+   "rate": 13.325
   }
  ],
  "banks": [
@@ -387,8 +387,8 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-11-30T13:18:47.354Z",
-   "ok": false,
+   "updated": "2026-12-03T01:57:27.576Z",
+   "ok": true,
    "offers": [
     {
      "name": "ВТБ-Вклад в рублях",
@@ -404,7 +404,7 @@
     {
      "name": "Накопительный ВТБ-Счет в рублях",
      "kind": "savings",
-     "rate": 14.7,
+     "rate": 15,
      "minSum": 1000,
      "termDays": null,
      "cond": false
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-01T20:47:08.108Z",
+   "updated": "2026-12-03T01:57:27.576Z",
    "ok": true,
    "offers": [
     {
@@ -577,7 +577,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-01T20:47:08.108Z",
+   "updated": "2026-12-03T01:57:27.576Z",
    "ok": true,
    "offers": [
     {
@@ -594,7 +594,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-01T20:47:08.108Z",
+   "updated": "2026-12-03T01:57:27.576Z",
    "ok": true,
    "offers": [
     {
@@ -673,8 +673,8 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-11-29T11:45:40.165Z",
-   "ok": false,
+   "updated": "2026-12-03T01:57:27.576Z",
+   "ok": true,
    "offers": [
     {
      "name": "Вклад «Мой Дом»",
@@ -693,7 +693,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-01T20:47:08.108Z",
+   "updated": "2026-12-03T01:57:27.576Z",
    "ok": true,
    "offers": [
     {
@@ -788,6 +788,18 @@
  "news": {
   "items": [
    {
+    "date": "2026-12-02",
+    "source": "Банк России",
+    "title": "Результаты мониторинга максимальных процентных ставок кредитных организаций (02.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=639318308662919901BANK_SECTOR.htm"
+   },
+   {
+    "date": "2026-12-02",
+    "source": "Банк России",
+    "title": "Банк России возобновляет проведение аукционов репо на срок 1 месяц (02.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=639318226199861438DKP.htm"
+   },
+   {
     "date": "2026-11-27",
     "source": "РИА Новости",
     "title": "Совфед включил пассивные доходы в основную базу по НДФЛ",
@@ -845,18 +857,18 @@
   ]
  },
  "log": [
-  "ok   cbr top-10",
   "ok   cbr calendar",
+  "ok   cbr top-10",
   "ok   news",
   "ok   bank gpb",
   "ok   bank tbank",
-  "ok   cbr key rate",
+  "ok   bank domrf",
   "ok   bank bspb",
+  "ok   cbr key rate",
   "ok   bank rshb",
+  "ok   bank vtb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
-  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
   "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bank vtb: https://www.vtb.ru/personal/vklady-i-scheta/: The operation was aborted due to timeout",
-  "FAIL bank domrf: https://domrfbank.ru/deposits/: The operation was aborted due to timeout"
+  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"
  ]
 }

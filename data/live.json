@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-06T11:40:12.284Z",
+ "updated": "2026-12-07T13:00:25.364Z",
  "key": {
   "current": {
-   "date": "2026-12-04",
+   "date": "2026-12-07",
    "rate": 14
   },
   "changes": [
@@ -387,7 +387,7 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -577,7 +577,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -594,7 +594,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -673,7 +673,7 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -693,7 +693,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-06T11:40:12.284Z",
+   "updated": "2026-12-07T13:00:25.364Z",
    "ok": true,
    "offers": [
     {
@@ -705,9 +705,9 @@
      "cond": true
     },
     {
-     "name": "Вклад «Осень»",
+     "name": "Вклад «Зимний Петербург»",
      "kind": "deposit",
-     "rate": 13.3,
+     "rate": 13.7,
      "minSum": null,
      "termDays": null,
      "cond": false
@@ -787,6 +787,18 @@
  },
  "news": {
   "items": [
+   {
+    "date": "2026-12-07",
+    "source": "Банк России",
+    "title": "Меры поддержки банков в 2027 году: временное продление, интеграция в регулирование (07.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=639322408251709976BANK_SECTOR.htm"
+   },
+   {
+    "date": "2026-12-07",
+    "source": "РИА Новости",
+    "title": "Эксперт оценил вероятность снижения ключевой ставки ЦБ в декабре",
+    "link": "https://ria.ru/20261207/stavka-2136740857.html"
+   },
    {
     "date": "2026-12-02",
     "source": "Банк России",
@@ -868,7 +880,7 @@
   "ok   cbr key rate",
   "ok   bank rshb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
-  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT"
+  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
+  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"
  ]
 }

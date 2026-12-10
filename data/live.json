@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-09T16:19:02.460Z",
+ "updated": "2026-12-10T17:56:46.310Z",
  "key": {
   "current": {
-   "date": "2026-12-09",
+   "date": "2026-12-10",
    "rate": 14
   },
   "changes": [
@@ -387,7 +387,7 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -577,7 +577,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -594,7 +594,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -673,7 +673,7 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -693,7 +693,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-09T16:19:02.460Z",
+   "updated": "2026-12-10T17:56:46.310Z",
    "ok": true,
    "offers": [
     {
@@ -885,14 +885,14 @@
   "ok   cbr calendar",
   "ok   news",
   "ok   bank gpb",
-  "ok   bank domrf",
-  "ok   bank tbank",
-  "ok   bank bspb",
   "ok   bank vtb",
+  "ok   bank tbank",
   "ok   cbr key rate",
+  "ok   bank bspb",
   "ok   bank rshb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
+  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
   "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"
+  "ok   bank domrf"
  ]
 }

@@ -13,17 +13,19 @@
   "https://www.cbr.ru/press/PR/?file=639322408251709976BANK_SECTOR.htm",
   "https://ria.ru/20261207/stavka-2136740857.html",
   "https://tass.ru/ekonomika/28396179",
-  "https://www.cbr.ru/press/PR/?file=639324068479517070RUONIA.htm"
+  "https://www.cbr.ru/press/PR/?file=639324068479517070RUONIA.htm",
+  "https://www.cbr.ru/press/PR/?file=639326037601670899SUP_MEAS.htm",
+  "https://www.cbr.ru/press/PR/?file=639325972506198565BANK_SECTOR.htm"
  ],
  "bankFails": {
   "vtb": 0,
   "gpb": 0,
   "tbank": 0,
   "rshb": 0,
-  "domrf": 0,
+  "domrf": 1,
   "bspb": 0,
-  "akbars": 16,
-  "uralsib": 16
+  "akbars": 17,
+  "uralsib": 17
  },
  "bill": "22:2026-11-24:Госдума: третье чтение",
  "key": 14

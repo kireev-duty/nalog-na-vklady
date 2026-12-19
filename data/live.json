@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:22:04.157Z",
+ "updated": "2026-12-19T09:00:29.872Z",
  "key": {
   "current": {
    "date": "2026-12-18",
@@ -110,7 +110,7 @@
     "final": true
    }
   },
-  "nextMeeting": "2026-12-18"
+  "nextMeeting": "2027-02-12"
  },
  "top10": [
   {
@@ -387,8 +387,8 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-12-17T09:32:28.016Z",
-   "ok": false,
+   "updated": "2026-12-19T09:00:29.872Z",
+   "ok": true,
    "offers": [
     {
      "name": "ВТБ-Вклад в рублях",
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-18T09:22:04.157Z",
+   "updated": "2026-12-19T09:00:29.872Z",
    "ok": true,
    "offers": [
     {
@@ -555,7 +555,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-18T09:22:04.157Z",
+   "updated": "2026-12-19T09:00:29.872Z",
    "ok": true,
    "offers": [
     {
@@ -572,7 +572,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-18T09:22:04.157Z",
+   "updated": "2026-12-19T09:00:29.872Z",
    "ok": true,
    "offers": [
     {
@@ -651,7 +651,7 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-12-18T09:22:04.157Z",
+   "updated": "2026-12-19T09:00:29.872Z",
    "ok": true,
    "offers": [
     {
@@ -671,7 +671,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-18T09:22:04.157Z",
+   "updated": "2026-12-19T09:00:29.872Z",
    "ok": true,
    "offers": [
     {
@@ -765,6 +765,12 @@
  },
  "news": {
   "items": [
+   {
+    "date": "2026-12-18",
+    "source": "Банк России",
+    "title": "Банк России принял решение сохранить ключевую ставку на уровне 14,00% годовых (18.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm"
+   },
    {
     "date": "2026-12-18",
     "source": "ТАСС",
@@ -886,15 +892,15 @@
   "ok   cbr top-10",
   "ok   cbr calendar",
   "ok   news",
-  "ok   bank gpb",
   "ok   bank tbank",
+  "ok   bank gpb",
   "ok   bank domrf",
-  "ok   cbr key rate",
   "ok   bank bspb",
+  "ok   bank vtb",
+  "ok   cbr key rate",
   "ok   bank rshb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
-  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bank vtb: https://www.vtb.ru/personal/vklady-i-scheta/: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT"
+  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
+  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"
  ]
 }

@@ -18,7 +18,8 @@
   "https://www.cbr.ru/press/PR/?file=639325972506198565BANK_SECTOR.htm",
   "https://www.cbr.ru/press/PR/?file=639328504809129255TODAY.htm",
   "https://tass.ru/ekonomika/28431183",
-  "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm"
+  "https://www.cbr.ru/press/PR/?file=18122026_133000key.htm",
+  "https://www.cbr.ru/press/PR/?file=639334630672560916DKP.htm"
  ],
  "bankFails": {
   "vtb": 0,
@@ -27,8 +28,8 @@
   "rshb": 0,
   "domrf": 0,
   "bspb": 0,
-  "akbars": 27,
-  "uralsib": 27
+  "akbars": 28,
+  "uralsib": 28
  },
  "bill": "22:2026-11-24:Госдума: третье чтение",
  "key": 14

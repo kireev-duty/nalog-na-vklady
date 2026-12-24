@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-23T09:46:17.396Z",
+ "updated": "2026-12-24T10:01:59.961Z",
  "key": {
   "current": {
-   "date": "2026-12-23",
+   "date": "2026-12-24",
    "rate": 14
   },
   "changes": [
@@ -387,13 +387,13 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
      "name": "ВТБ-Вклад в рублях",
      "kind": "deposit",
-     "rate": 14,
+     "rate": 14.5,
      "minSum": 10000,
      "termDays": {
       "from": 61,
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
@@ -555,7 +555,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
@@ -572,7 +572,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
@@ -651,7 +651,7 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
@@ -671,7 +671,7 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-23T09:46:17.396Z",
+   "updated": "2026-12-24T10:01:59.961Z",
    "ok": true,
    "offers": [
     {
@@ -909,7 +909,6 @@
  "log": [
   "ok   cbr top-10",
   "ok   cbr calendar",
-  "ok   news",
   "ok   bank gpb",
   "ok   bank tbank",
   "ok   bank vtb",
@@ -917,8 +916,9 @@
   "ok   bank bspb",
   "ok   cbr key rate",
   "ok   bank rshb",
+  "ok   news",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
-  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
-  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"
+  "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT",
+  "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT"
  ]
 }

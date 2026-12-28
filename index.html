@@ -25,9 +25,10 @@ h2{font-size:1.15rem;margin:0 0 12px;display:flex;align-items:center;gap:10px}
 h2 .n{display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-size:.85rem;font-weight:700;flex:none}
 h3{font-size:1rem;margin:16px 0 8px}
 p.lead{color:var(--muted);margin:0;max-width:720px}
-.live{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 18px}
-.chip{background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.88rem;box-shadow:var(--shadow);white-space:nowrap}
-.chip b{font-variant-numeric:tabular-nums}
+.live{display:flex;flex-wrap:wrap;align-items:center;align-content:flex-start;gap:6px 20px;margin:14px 0 18px;min-height:64px;font-size:.88rem;color:var(--muted)}
+.live b{color:var(--text);font-variant-numeric:tabular-nums}
+@media (max-width:600px){.live{min-height:114px}}
+.chip{color:var(--text);background:var(--card);border:1px solid var(--line);border-radius:999px;padding:6px 12px;font-size:.88rem;box-shadow:var(--shadow);white-space:nowrap}
 .chip.warn{background:var(--gold-soft);border-color:transparent}
 .card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;margin:0 0 16px;box-shadow:var(--shadow)}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}
@@ -68,7 +69,8 @@ th{font-size:.82rem;color:var(--muted);font-weight:600}
 .pill{display:inline-block;padding:2px 9px;border-radius:999px;font-size:.8rem;background:var(--accent-soft);color:var(--accent);white-space:nowrap}
 .pill.warn{background:var(--gold-soft);color:var(--gold)}
 .pill.bad{background:var(--bad-soft);color:var(--bad)}
-.note{background:var(--gold-soft);border-radius:12px;padding:10px 12px;font-size:.9rem;margin-top:12px}
+.note{background:var(--bg);border-radius:12px;padding:10px 12px;font-size:.9rem;margin-top:12px}
+.note.warn{background:var(--gold-soft)}
 .cmp{display:grid;grid-template-columns:1fr 1fr;gap:10px}
 .cmp div{border:1px solid var(--line);border-radius:12px;padding:10px 12px}
 .cmp b{display:block;font-size:1.35rem;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -100,7 +102,7 @@ footer{color:var(--muted);font-size:.85rem;margin-top:24px;line-height:1.6}
 .gauge i{display:block;height:100%;background:var(--accent);border-radius:999px;transition:width .3s}
 .gauge-txt{font-size:.85rem;margin-top:4px}
 .zero{margin:8px 0 0;font-size:.92rem}
-button.link{min-height:32px;padding:4px 10px;margin-left:4px;border-color:var(--gold);background:none;color:inherit;font-weight:600}
+button.link{min-height:32px;padding:4px 10px;margin-left:4px;background:none;color:inherit;font-weight:600}
 .flash{animation:flash .9s ease-out}
 @keyframes flash{from{background:var(--accent-soft);border-radius:8px}to{background:transparent}}
 @media (prefers-reduced-motion:reduce){.flash{animation:none}.gauge i{transition:none}}
@@ -113,7 +115,7 @@ input[aria-invalid="true"]{border-color:var(--bad);background:var(--bad-soft)}
 .tabs{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none}
 .tabrow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:6px}
 .tab-sum{font-size:.9rem;color:var(--text);text-decoration:none;min-width:0}
-.share{flex:none;margin-left:auto;font-size:.85rem}
+button.share{flex:none;margin-left:auto;font-size:.85rem}
 .shared{margin:0 0 12px}
 .share-box{margin:0 0 12px}
 @media (max-width:420px){.m-hide2{display:none}}
@@ -125,7 +127,6 @@ h2,.total{scroll-margin-top:120px}
 .tabs button{flex:none;border-radius:999px;font-weight:600;color:var(--muted)}
 .tabs button[aria-selected="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
 @media (prefers-color-scheme:dark){.tabs button[aria-selected="true"]{color:#0c1210}}
-@media (max-width:600px){.live{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;margin-right:-16px;padding-right:16px}.live::-webkit-scrollbar{display:none}}
 </style>
 </head>
 <body>
@@ -133,7 +134,7 @@ h2,.total{scroll-margin-top:120px}
 <header class="top">
   <h1>Налог на вклады: 2025–2028</h1>
   <p class="lead">НДФЛ с процентов по вкладам, где выгоднее после налога и сколько нужно, чтобы жить на проценты. Ставки обновляются каждый день.</p>
-  <div class="live" id="live" aria-live="polite"><span class="chip">Загружаю свежие данные…</span></div>
+  <div class="live" id="live" aria-live="polite"><span>Загружаю свежие данные…</span></div>
 </header>
 
 <div class="tabbar">
@@ -751,14 +752,13 @@ function update() {
   $("tab-sum").innerHTML = `НДФЛ за ${r.year}: <b>${rubs(r.tax)}</b><span class="m-hide2"> · проценты ${rubs(r.interest)}</span> <span class="sub">→ к итогу</span>`;
   const taxEl = $("res-tax"), taxTxt = rubs(r.tax);
   if (taxEl.textContent !== taxTxt) { taxEl.textContent = taxTxt; taxEl.classList.remove("flash"); void taxEl.offsetWidth; taxEl.classList.add("flash"); }
-  $("res-pills").innerHTML = r.base === 0
-    ? `<span class="pill">в пределах льготы — налога нет</span>`
-    : `<span class="pill${r.effRate > 0.13 ? " warn" : ""}">ставка ${pct(r.effRate, 2)} с облагаемой части</span>`;
+  $("res-pills").innerHTML = r.base === 0 ? ""
+    : `<span class="${r.effRate > 0.13 ? "pill warn" : "sub"}">ставка ${pct(r.effRate, 2)} с облагаемой части</span>`;
 
   // how much of the allowance is used and where the tax starts
   const used = r.free > 0 ? Math.min(1, r.interest / r.free) : 1;
   let gauge = `<div class="gauge" role="img" aria-label="Льгота использована на ${Math.round(used * 100)}%"><i style="width:${(used * 100).toFixed(1)}%"></i></div>
-    <div class="sub gauge-txt">Льгота ${rubs(r.free)}: использовано ${rubs(Math.min(r.interest, r.free))} (${Math.round(used * 100)}%)</div>`;
+    <div class="sub gauge-txt">Льгота использована на ${Math.round(used * 100)}%</div>`;
   if (r.base === 0) {
     const g = r.yld?.gross;
     gauge += `<p class="zero">Налог появится, когда проценты за год превысят <b>${rubs(r.free)}</b>${r.interest > 0 ? ` — ещё ${rubs(r.freeLeft)}` : ""}.`
@@ -777,36 +777,39 @@ function update() {
 
   const rows = [["Проценты за год, всего", rubs(r.interest)], [`Льгота: 1 млн × ${pct(r.keyRate, 2)}`, "− " + rubs(r.free)], ["Облагается", rubs(r.base), 1]];
   for (const s of r.steps) rows.push([`&nbsp;&nbsp;из них по ${pct(s.rate, 0)}`, rubs(s.amount)]);
-  if (r.isNew) {
+  if (r.tax === 0 && r.bank === 0) {
+    // nothing to pay: the big zero already says it
+  } else if (r.isNew) {
     rows.push(["Удержат банки (13%)", rubs(r.bank)], [`Доначислит ФНС, до ${r.payBy}`, rubs(r.fnsExtra)]);
   } else {
     if (r.bank > 0) rows.push(["Уже удержано", "− " + rubs(r.bank)]);
     rows.push([`К уплате по уведомлению до ${r.payBy}`, rubs(Math.max(0, r.tax - r.bank)), 1]);
   }
-  rows.push(["Проценты после налога", rubs(r.interest - r.tax)]);
+  if (r.tax > 0) rows.push(["Проценты после налога", rubs(r.interest - r.tax)]);
   $("res-table").innerHTML = rows.map(x => `<tr${x[2] ? ' class="strong"' : ""}><td>${x[0]}</td><td class="r">${x[1]}</td></tr>`).join("");
 
   const d = r.newTax - r.oldTax;
-  $("res-cmp").innerHTML = `
+  $("res-cmp").innerHTML = r.base === 0
+    ? `<p class="sub" style="margin:0">По правилам ${r.isNew ? "2025–2026" : "с 2027"} при тех же процентах налога тоже нет.</p>`
+    : `
     <div class="cmp">
       <div><span class="sub">2025–2026: отдельно от зарплаты</span><b>${rubs(r.oldTax)}</b></div>
       <div><span class="sub">с 2027: поверх зарплаты</span><b>${rubs(r.newTax)}</b></div>
     </div>
-    <p class="sub" style="margin:8px 0 0">${r.base === 0 ? "Проценты в пределах льготы — налога нет ни по старым, ни по новым правилам. Зарплата начнёт влиять, только когда проценты превысят льготу."
-      : d === 0 ? (sal > 0 ? "Разницы нет: вместе с зарплатой всё укладывается в 13%." : "Разницы нет: всё укладывается в 13%. Введи зарплату выше — с 2027 она может поднять ставку.")
+    <p class="sub" style="margin:8px 0 0">${d === 0 ? (sal > 0 ? "Разницы нет: вместе с зарплатой всё укладывается в 13%." : "Разницы нет: всё укладывается в 13%. Введи зарплату выше — с 2027 она может поднять ставку.")
       : `Новые правила дороже на <b class="up">${rubs(d)}</b> в год — только налог с процентов, налог с зарплаты не меняется.`}</p>`;
 
   if (r.yld) {
     $("res-yield").innerHTML = `<table style="margin-top:10px">
       <tr><td>Доходность до налога</td><td class="r">${pct(r.yld.gross, 2)}</td></tr>
-      <tr><td>После налога</td><td class="r">${pct(r.yld.net, 2)}</td></tr>
+      ${r.tax > 0 ? `<tr><td>После налога</td><td class="r">${pct(r.yld.net, 2)}</td></tr>` : ""}
       <tr class="strong"><td>После налога и инфляции ${pct(r.yld.inflation, 1)}</td><td class="r ${r.yld.real < 0 ? "up" : "down"}">${pct(r.yld.real, 2)}</td></tr>
     </table>`;
   } else $("res-yield").innerHTML = "";
 
   let extra = "";
-  if (r.base === 0 && r.interest > 0) extra = `До конца льготы ещё ${rubs(r.freeLeft)} процентов без налога. `;
   if (r.room !== null && r.base > 0) extra = `До ставки ${pct(r.nextRate, 0)} ещё ${rubs(r.room)} облагаемых процентов${r.isNew ? " (вместе с зарплатой)" : ""}. `;
+  $("res-note").classList.toggle("warn", !r.keyKnown);
   $("res-note").innerHTML = extra + (r.isNew
     ? "Правила с 2027 — по законопроекту № 617-9. Как банки поделят льготу между собой, закон не раскрывает: здесь банки удерживают 13% со всей облагаемой части, точную сумму сведёт ФНС."
     : "Налог с процентов банки сами не удерживают: ФНС соберёт данные из всех банков и пришлёт уведомление.")
@@ -985,12 +988,12 @@ function renderLive() {
     return;
   }
   const chips = [];
-  if (L.key?.current) chips.push(`<span class="chip">Ключевая ставка <b>${fmt(L.key.current.rate, 2)}%</b></span>`);
-  if (L.key?.nextMeeting) chips.push(`<span class="chip">Заседание ЦБ <b>${ruDate(L.key.nextMeeting)}</b></span>`);
+  if (L.key?.current) chips.push(`<span>Ключевая ставка <b>${fmt(L.key.current.rate, 2)}%</b></span>`);
+  if (L.key?.nextMeeting) chips.push(`<span>Заседание ЦБ <b>${ruDate(L.key.nextMeeting)}</b></span>`);
   const t = L.top10?.at(-1);
-  if (t) chips.push(`<span class="chip">Макс. ставка топ-10 банков <b>${fmt(t.rate, 2)}%</b></span>`);
+  if (t) chips.push(`<span>Макс. ставка топ-10 банков <b>${fmt(t.rate, 2)}%</b></span>`);
+  chips.push(`<span>Данные от <b>${ruDate(L.updated)}</b></span>`);
   if (L.bill) chips.push(`<span class="chip warn">Закон 617-9: <b>${esc(L.bill.stage)}</b></span>`);
-  chips.push(`<span class="chip">Данные от <b>${ruDate(L.updated)}</b></span>`);
   $("live").innerHTML = chips.join("");
 
   const items = L.news?.items || [];

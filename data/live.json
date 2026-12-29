@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-28T11:06:34.687Z",
+ "updated": "2026-12-29T10:42:09.567Z",
  "key": {
   "current": {
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "rate": 14
   },
   "changes": [
@@ -387,7 +387,7 @@
    "id": "vtb",
    "name": "ВТБ",
    "url": "https://www.vtb.ru/personal/vklady-i-scheta/",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
@@ -505,7 +505,7 @@
    "id": "gpb",
    "name": "Газпромбанк",
    "url": "https://www.gazprombank.ru/personal/increase/deposits/",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
@@ -555,7 +555,7 @@
    "id": "tbank",
    "name": "Т-Банк",
    "url": "https://www.tbank.ru/savings/deposit/",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
@@ -572,7 +572,7 @@
    "id": "rshb",
    "name": "Россельхозбанк",
    "url": "https://www.rshb.ru/natural/deposits/",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
@@ -651,13 +651,13 @@
    "id": "domrf",
    "name": "Банк ДОМ.РФ",
    "url": "https://domrfbank.ru/deposits/",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
      "name": "Вклад «Мой Дом»",
      "kind": "deposit",
-     "rate": 14.5,
+     "rate": 14.8,
      "minSum": 30000,
      "termDays": {
       "from": 61,
@@ -671,13 +671,13 @@
    "id": "bspb",
    "name": "Банк Санкт-Петербург",
    "url": "https://www.bspb.ru/retail/deposits",
-   "updated": "2026-12-28T11:06:34.687Z",
+   "updated": "2026-12-29T10:42:09.567Z",
    "ok": true,
    "offers": [
     {
      "name": "Накопительный счёт",
      "kind": "savings",
-     "rate": 15.5,
+     "rate": 16,
      "minSum": null,
      "termDays": null,
      "cond": true
@@ -765,6 +765,18 @@
  },
  "news": {
   "items": [
+   {
+    "date": "2026-12-29",
+    "source": "Банк России",
+    "title": "Информация о порядке расчета и публикации процентной ставки RUONIA, индекса RUONIA и срочной версии RUONIA в период новогодних праздников (29.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=639341440208415844RUONIA.htm"
+   },
+   {
+    "date": "2026-12-28",
+    "source": "Банк России",
+    "title": "Завершено финансовое оздоровление АО «БМ-Банк» (28.12.2026)",
+    "link": "https://www.cbr.ru/press/PR/?file=639340666065356339BANK_SECTOR.htm"
+   },
    {
     "date": "2026-12-25",
     "source": "ТАСС",
@@ -913,16 +925,16 @@
   ]
  },
  "log": [
-  "ok   cbr calendar",
   "ok   cbr top-10",
+  "ok   cbr calendar",
   "ok   news",
   "ok   bank gpb",
   "ok   bank tbank",
   "ok   bank domrf",
+  "ok   bank vtb",
+  "ok   bank bspb",
   "ok   cbr key rate",
   "ok   bank rshb",
-  "ok   bank bspb",
-  "ok   bank vtb",
   "FAIL bank uralsib: https://www.uralsib.ru/vklady-scheta/vklady: fetch failed",
   "FAIL bill 617-9: https://sozd.duma.gov.ru/bill/617-9: UND_ERR_CONNECT_TIMEOUT",
   "FAIL bank akbars: https://www.akbars.ru/individuals/deposits/: UND_ERR_CONNECT_TIMEOUT"

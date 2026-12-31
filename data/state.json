@@ -31,10 +31,10 @@
   "gpb": 0,
   "tbank": 0,
   "rshb": 0,
-  "domrf": 0,
+  "domrf": 1,
   "bspb": 0,
-  "akbars": 36,
-  "uralsib": 36
+  "akbars": 37,
+  "uralsib": 37
  },
  "bill": "22:2026-11-24:Госдума: третье чтение",
  "key": 14
